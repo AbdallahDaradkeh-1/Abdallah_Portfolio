@@ -218,12 +218,22 @@ nav a:hover::after {
   color: #121212 !important;
   background-image: linear-gradient(
     to left,
-    oklch(80.8% 0.114 19.571),
-    oklch(70.4% 0.191 22.216)
+    oklch(84.549% 0.06838 18.524),
+    oklch(69.951% 0.23384 315.11)
   );
   border-radius: 999.9rem;
   padding: 1.2rem 2.4rem;
   margin-right: 3rem;
+}
+.btn:hover {
+  background-image: linear-gradient(
+    to right,
+    oklch(84.549% 0.06838 18.524),
+    oklch(69.951% 0.23384 315.11)
+  );
+  border: solid 0.3rem oklch(69.951% 0.23384 315.11);
+  box-shadow: 0 0 1rem oklch(69.951% 0.23384 315.11);
+  cursor: pointer;
 }
 .hire-me-btn-container {
   margin-top: 5rem;
@@ -525,15 +535,11 @@ nav a:hover::after {
 .contact-btn {
   padding: 0.7rem 2rem;
   text-align: center;
-  /* background-image: linear-gradient(
-    to left,
-    rgb(121, 40, 202),
-    rgb(255, 0, 128)
-  ); */
+
   background-image: linear-gradient(
     to left,
     oklch(80.8% 0.114 19.571),
-    oklch(70.4% 0.191 22.216)
+    oklch(69.951% 0.23384 315.11)
   );
   border-radius: 2.5rem;
   color: white;
