@@ -253,6 +253,7 @@ nav a:hover::after {
 }
 .about-heading-reflex {
   display: inline-block; /* Required for individual character effects */
+  color: oklch(70.4% 0.191 22.216);
   transition: transform 0.2s;
   padding: 0;
   margin: 0;
